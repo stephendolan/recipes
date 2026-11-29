@@ -10,3 +10,17 @@ The household food inventory lives in Google, not in this repo, so there is exac
 History: a CSV mirror of the inventory briefly lived in this folder on Nov 29, 2026 and was removed the same day at Stephen's direction to avoid divergence. Do not recreate a mirror; reference or edit the sheet instead.
 
 Noted but not inventoried: chili powder was not clearly seen in the Nov 29, 2026 spice drawer photo, so it stays unconfirmed until someone spots it.
+
+## Kitchen equipment (Stephen, Nov 29, 2026)
+
+Static list, kept here because it does not change like food inventory does:
+
+- Large food processor
+- Instant Pot (also covers the slow-cooker role)
+- Toaster and toaster oven
+- Carbon steel nonstick pans, three sizes
+- Dutch oven, decent size
+- Two saucepans
+- Steamer basket
+
+Planning rules that follow from this: favor one-pan and one-pot meals, low cleanup even at the cost of slightly more advanced prep, active evening prep at or under about 30 minutes, and use overnight hands-off steps (marinades, cold ferments, slow cooking) freely.
